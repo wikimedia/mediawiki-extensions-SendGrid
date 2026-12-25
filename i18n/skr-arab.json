@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"sendgrid-desc": "میڈیاوکی دی سینڈگرڈ اے پی آئی واٹوں ایمیل بھیڄو۔"
+	"sendgrid-desc": "میڈیاوکی دی سینڈگرڈ اے پی آئی واٹوں ایمیل بھیڄو۔",
+	"sendgrid-email-not-sent": "ای میل API دے مسئلے دی وجہ توں کائنی بھیجی ڳئی۔ اپݨی API کلید جانچو تے پک کرو جو اے درست ہے۔"
 }
